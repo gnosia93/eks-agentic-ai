@@ -98,6 +98,61 @@ jobs:
         run: npx promptfoo@latest eval --ci --output-file results.json
 ```
 
+#### GitHub Actions 설정 (.github/workflows/llm-eval.yml) ####
+
+프로젝트 최상단에 .github/workflows/llm-eval.yml 파일을 생성해 넣어두면, main 브랜치로 향하는 PR이 열릴 때마다 자동 실행된다.
+
+```
+name: LLM Quality Gate (DeepEval)
+
+on:
+  pull_request:
+    branches: [ main ] # main 브랜치로 PR을 보낼 때 자동 실행
+
+jobs:
+  evaluate-llm:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 1. 코드 체크아웃
+        uses: actions/checkout@v4
+
+      - name: 2. Python 환경 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 3. 패키지 설치
+        run: |
+          pip install -r requirements.txt
+          pip install deepeval
+
+      - name: 4. DeepEval 자동 평가 실행
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }} # GitHub Secrets에 등록된 키 사용
+        run: |
+          deepeval test run tests/test_rag_app.py
+```
+
+#### GitLab CI/CD 설정 (.gitlab-ci.yml) ####
+
+프로젝트 최상단에 .gitlab-ci.yml 파일을 생성해 넣어두면, GitLab에서 Merge Request(MR)가 생성될 때마다 자동 실행된다.
+```
+stages:
+  - evaluate
+
+deepeval_quality_gate:
+  stage: evaluate
+  image: python:3.11-slim
+  only:
+    - merge_requests # MR(PR)이 생성되거나 업데이트될 때만 실행
+  before_script:
+    - pip install -r requirements.txt
+    - pip install deepeval
+  script:
+    # GitLab CI/CD Variables에 OPENAI_API_KEY 등록 필요
+    - deepeval test run tests/test_rag_app.py
+```
+
 
 ### 추가 운영팁 ###
 1. 프롬프트 템플릿화: .txt 파일 안에 변수가 들어갈 자리를 {{ input }}처럼 플레이스홀더로 관리하고, 파이썬 코드(agent.py)에서 이를 렌더링하는 방식을 사용하면 코드가 더 깔끔해 진다.
