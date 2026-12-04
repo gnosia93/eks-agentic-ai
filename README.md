@@ -62,9 +62,9 @@ _Drawn using Nano Banana 2.0 with a rough prompt, Not perfect but it's amazing !
    - [LLMOps의 개념 (기존 MLOps와의 차이점 및 전체 라이프사이클)](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/8-llmops.md)
    - [프롬프트 버전 관리 (코드와 프롬프트의 분리, Git 기반 관리)](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/8-prompt-version.md)
    - [에이전트 로직 테스트 자동화 (DeepEval / Promptfoo를 활용한 정량 평가 및 CI/CD 연동)](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/9-cicd-agent-test.md)
-   - 4. 배포 및 서빙 아키텍처 (Gateway 통합 라우팅 및 Semantic Caching 최적화)
-   - 5. 보안 및 가드레일 (입·출력 필터링 및 PII 보호)
-   - 6. 관찰 가능성(Observability)과 피드백 루프 (운영 모니터링 및 데이터 기반 지속 개선)
+   - 배포 및 서빙 아키텍처 (Gateway 통합 라우팅 및 Semantic Caching 최적화)
+   - 보안 및 가드레일 (입·출력 필터링 및 PII 보호)
+   - 관찰 가능성(Observability)과 피드백 루프 (운영 모니터링 및 데이터 기반 지속 개선)
 
 
      
