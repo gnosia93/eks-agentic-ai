@@ -6,7 +6,7 @@
 LangGraph 에이전트가 LiteLLM Gateway를 통해 모델을 호출하면서, 전체 실행 과정(노드 이동, 도구 호출, 사고 루프)을 OTel로 추적해 관측 서버(Langfuse / Arize Phoenix 등)로 보내는 전체 예제이다.
 
 
-## 트레이싱 하기 ##
+### 1. 패키지 설치 ###
 
 ```
 pip install langgraph langchain-openai \
@@ -14,7 +14,7 @@ pip install langgraph langchain-openai \
   opentelemetry-sdk opentelemetry-exporter-otlp
 ```
 
-## python 예제 코드 ##
+### 2. Langgraph 예제 코드 ###
 ```
 import os
 import base64
@@ -111,3 +111,5 @@ if __name__ == "__main__":
     # 스크립트 종료 전, 백그라운드 큐에 남은 OTel 스팬을 서버로 완전히 밀어내기 (단발성 스크립트 필수)
     tracer_provider.force_flush()
 ```
+
+### 3. 관측 서버 띄우기 & 대시보드에서 트리 구조 보는 방법 ###
