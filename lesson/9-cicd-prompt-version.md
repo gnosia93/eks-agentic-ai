@@ -46,7 +46,7 @@ repo/
     └── agent.py                   # 프롬프트를 파일에서 로드
 ```
 
-* flow
+* 프로프트 수정 플로우.
 ```
 1. 프롬프트 수정
    prompts/system_prompt.txt 수정
@@ -68,8 +68,7 @@ repo/
 
 6. 문제 발생 시 롤백
    git revert → 이전 프롬프트로 즉시 복원
-```
-* "Pull Request"는 내가 push한 게 아니라, 메인 브랜치 관리자에게 "내 변경사항을 당겨가(pull) 주세요"라고 요청(request)한다는 의미이다. 내 입장에서는 push했지만, 메인 브랜치 입장에서는 내 코드를 pull해오는 거라서 Pull Request 인거으로 관점이 메인 브랜치 쪽에 있다. 참고로 GitLab에서는 이를 Merge Request(MR)라고 부른다. 
+``` 
 
 ### GitHub 액션 (예시) ###
 ```
