@@ -19,7 +19,7 @@ LLMOps(Large Language Model Operations)는 쉽게 말해 "LLM 기반 서비스�
 * 템플릿화: 사용자 입력에 따라 동적으로 변하는 프롬프트를 표준화한다.
 
 #### 3. 평가 및 검증 (Evaluation) ####
-* 자동 평가: promptfoo, DeepEval 같은 도구로 정확도, 환각(Hallucination), 편향성을 체크한다.
+* 자동 평가: promptfoo, [DeepEval](https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/deepeval_guide.md) 같은 도구로 정확도, 환각(Hallucination), 편향성을 체크한다.
 * LLM-as-a-Judge: 고성능 모델(GPT-4 등)이 하위 모델의 답변을 채점하게 한다.
 
 #### 4. 배포 및 서빙 (Deployment & Serving) ####
