@@ -25,6 +25,9 @@ LLMOps(Large Language Model Operations)는 쉽게 말해 "LLM 기반 서비스�
 #### 4. 배포 및 서빙 (Deployment & Serving) ####
 * Gateway: 여러 LLM API(OpenAI, Anthropic, Bedrock 등)를 하나의 통로로 관리한다.
 * Caching: 자주 묻는 질문은 캐싱 처리하여 비용을 아끼고 속도를 높인다.
+  
+![](https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/images/llm-gateway-semantic-cache.png)
+
 
 #### 5. 모니터링 및 관측성 (Monitoring & Observability) #### 
 * Traces: 사용자의 질문부터 답변까지 내부에서 어떤 일이 일어났는지(RAG 검색 결과 등) 추적한다.(LangSmith, Arize Phoenix 등).
