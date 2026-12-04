@@ -15,6 +15,7 @@ main 브랜치 (프로덕션)         ← 여기에 머지되어야 실제 반�
         머지                ← 이때 비로소 main에 반영
 ```
 
+#### 1. feature 브랜치 푸시 ####
 ```
 git checkout main
 git pull origin main
@@ -26,35 +27,12 @@ git commit -m "작업 내용 요약"
 git push origin feature/원하는이름
 ```
 
+#### 2. git 웹 UI 에서 PR(Pull Request) 생성 버튼 킅릭 ####
+#### 3. CI 파이프라인 트리거 ####
 
-### CI/CD 파이프라인 구조 ###
-CI/CD 파이프라인은 보통 두 시점에 트리거 된다.
-```
-PR 생성/업데이트 시 (CI):
-feature 브랜치 → push → PR 생성
-                        │
-                        ▼
-                  CI 파이프라인 실행
-                  ├── 테스트
-                  ├── promptfoo eval
-                  └── 결과 리포트
-                        │
-                  통과 → 머지 허용
-                  실패 → 머지 차단
+아래는 PR(또는 MR)을 올렸을 때 자동으로 DeepEval 테스트를 실행하고, 통과해야만 머지할 수 있게 만드는 GitHub과 GitLab 설정 파일이다.
 
-main에 머지 시 (CD):
-PR 머지 → main 브랜치 변경
-          │
-          ▼
-          CD 파이프라인 실행
-          ├── 빌드
-          ├── 이미지 생성
-          └── 프로덕션 배포
-```
-* CI = PR 단계에서 "이거 합쳐도 되나?" 검증
-* CD = 머지 후 "프로덕션에 배포" 실행
-
-### 프로젝트 구조 ###
+* 프로젝트 구조
 ```
 repo/
 ├── prompts/
@@ -68,7 +46,7 @@ repo/
     └── agent.py                   # 프롬프트를 파일에서 로드
 ```
 
-### 워크 플로우 ###
+* flow
 ```
 1. 프롬프트 수정
    prompts/system_prompt.txt 수정
