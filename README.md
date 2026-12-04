@@ -58,7 +58,7 @@ _Drawn using Nano Banana 2.0 with a rough prompt, Not perfect but it's amazing !
    - [골든 데이터셋 구축](https://github.com/gnosia93/langgraph-agentic-ai/blob/main/lesson/8-golden-data.md)
    - https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/7-llm-eval-hands-on.md  
     
-* L8. LLMOps
+* [L8. LLMOps](https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/8-llm-ops-guide.md)
    - [LLMOps의 개념 (기존 MLOps와의 차이점 및 전체 라이프사이클)](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/8-llmops.md)
    - [프롬프트 버전 관리 (코드와 프롬프트의 분리, Git 기반 관리)](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/8-prompt-version.md)
    - [에이전트 로직 테스트 자동화 (DeepEval / Promptfoo를 활용한 정량 평가 및 CI/CD 연동)](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/9-cicd-agent-test.md)
