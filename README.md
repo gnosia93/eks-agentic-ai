@@ -59,7 +59,7 @@ _Drawn using Nano Banana 2.0 with a rough prompt, Not perfect but it's amazing !
    - https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/7-llm-eval-hands-on.md  
     
 * L8. LLMOps
-   - [LLMOps의 개념](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/9-cicd-llmops.md)
+   - [LLMOps의 개념](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/8-llmops.md)
    - [프롬프트 버전 관리](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/9-cicd-prompt-version.md)
    - [에이전트 로직 테스트 자동화](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/9-cicd-agent-test.md)
    - 깃랩으로 통합하기
