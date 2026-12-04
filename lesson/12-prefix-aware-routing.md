@@ -10,12 +10,12 @@ vLLM 앞단 라우팅 서버는 크게 세 부류예요: ① vLLM 진영 공식,
 ### ① vLLM 진영 (가장 직접적) ###
 
 * vLLM Production Stack: vLLM 팀 공식 K8s 배포 스택. prefix-aware routing + KV 캐시 공유(LMCache 연동) 내장. "같은 prompt prefix 요청을 같은 인스턴스로" 보내줘요. (문서) — vLLM만 쓴다면 1순위 후보.
-* vLLM Router: 위 스택의 라우터 컴포넌트. round-robin 말고 prefill/decode 인지 + 세션 어피니티 + prefix 인지 같은 정교한 알고리즘 제공. (소개)
+* vLLM Router: 위 스택의 라우터 컴포넌트. round-robin 말고 prefill/decode 인지 + 세션 어피니티 + prefix 인지 같은 정교한 알고리즘 제공.
 
 ### ② Kubernetes 표준 — Gateway API Inference Extension (GIE) ###
 
-* llm-d + Endpoint Picker(EPP): K8s 네이티브 분산 추론 프레임워크. EPP가 KV/prefix 캐시 인지 라우팅을 담당. Red Hat·Google·NVIDIA·IBM 등이 미는 표준화 흐름이고 CNCF로 들어갔어요. (가이드)
-* GKE Inference Gateway: 위 EPP 기반의 구글 매니지드 버전(cache-aware routing). GKE 한정이지만 개념 참고용. (설명)
+* llm-d + Endpoint Picker(EPP): K8s 네이티브 분산 추론 프레임워크. EPP가 KV/prefix 캐시 인지 라우팅을 담당. Red Hat·Google·NVIDIA·IBM 등이 미는 표준화 흐름이고 CNCF로 들어갔어요. 
+* GKE Inference Gateway: 위 EPP 기반의 구글 매니지드 버전(cache-aware routing). GKE 한정이지만 개념 참고용.
 이 방향의 장점: Kubernetes Gateway API 표준을 따르므로 EKS에도 이식성이 좋아요.
 
 ### ③ 기타 K8s 네이티브 라우터 ###
