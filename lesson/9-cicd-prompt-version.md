@@ -15,6 +15,18 @@ main 브랜치 (프로덕션)         ← 여기에 머지되어야 실제 반�
         머지                ← 이때 비로소 main에 반영
 ```
 
+```
+git checkout main
+git pull origin main
+git checkout -b feature/원하는이름
+# --- (여기서 코드/프롬프트 수정 작업) ---
+git status 
+git add .
+git commit -m "작업 내용 요약"
+git push origin feature/원하는이름
+```
+
+
 ### CI/CD 파이프라인 구조 ###
 CI/CD 파이프라인은 보통 두 시점에 트리거 된다.
 ```
