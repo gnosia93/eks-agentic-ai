@@ -113,3 +113,19 @@ if __name__ == "__main__":
 ```
 
 ### 3. 관측 서버 띄우기 & 대시보드에서 트리 구조 보는 방법 ###
+
+
+#### ① 관측 서버 실행 (새 터미널 창에서 실행) ####
+
+```bash
+pip install arize-phoenix
+phoenix serve
+```
+실행 후 브라우저에서 http://localhost:6006 로 접속한다.
+
+
+#### ② 대시보드에 찍히는 실제 Trace 트리 구조 ####
+
+웹 화면에서 langgraph-customer-agent 프로젝트를 클릭하고 방금 실행된 Trace 1건을 누르면, 아래와 같이 에이전트의 사고 과정과 도구 호출이 계층 트리(Waterfall)로 펼쳐진다.
+
+
