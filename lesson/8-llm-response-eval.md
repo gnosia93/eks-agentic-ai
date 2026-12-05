@@ -1,3 +1,5 @@
+![](https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/images/llm-answer-eval.jpg)
+
 LLM 답변 품질 평가는 크게 자동 평가와 사람 평가로 나뉘고, 실무에서는 둘을 섞어서 씁니다. 대표적인 방식들을 정리해드릴게요.
 
 기준(무엇을 평가하나) 먼저 "품질"을 여러 축으로 나눕니다.
