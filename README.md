@@ -70,7 +70,7 @@ _Drawn using Nano Banana 2.0 with a rough prompt, Not perfect but it's amazing !
      
 ### _Appendix_ ###
 
-* [AI Engineering - Prompt/Context/Harness](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/a5.harness-eng.md)
+* [AI 에이전트 엔지니어링 - Prompt/Context/Harness](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/a5.harness-eng.md)
 * [promptfoo로 모델 평가하기](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/a7.promptfoo.md)
 * [promptfoo로 모델 취약점 점검하기](https://github.com/gnosia93/langgraph-agentic-ai/blob/main/lesson/a7.promptfoo-security.md)
 * [TensorRT-LLM Speculative 디코딩](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/a8-speculative-decoding.md)
