@@ -5,17 +5,7 @@ RAG(Retrieval-Augmented Generation) 시스템의 평가는 일반적인 LLM 평�
 
 ### 📐 1. RAG 평가의 핵심 기준: RAG Triad ###
 RAG 파이프라인의 품질은 다음 세 가지 축으로 평가합니다.
-```
-       [ Query ]
-        /     \
-       /       \
-  Context       Answer
- Relevance       Relevance
-     /               \
-    v                 v
-[ Context ] ------> [ Response ]
-           Groundedness             
-```
+![](https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/images/rag-eval-triad.jpg)
 
 #### ① 맥락 관련성 (Context Relevance) ####
 유저가 던진 질문에 대해, 검색기(Retriever)가 진짜 쓸모 있는 문서들을 잘 찾아왔는가? (노이즈가 얼마나 섞였는가?)
