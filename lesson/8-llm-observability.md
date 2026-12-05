@@ -130,3 +130,9 @@ phoenix serve
 
 ![](https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/images/otel-trace-span.png)
 
+
+#### ③ 대시보드에서 확인할 수 있는 핵심 포인트 ####
+
+* 병목 구간 파악: 전체 2.35초 중 DB 조회(0.02초)는 순식간에 끝났고, LiteLLM을 통한 1차·2차 모델 호출에 각각 1.10초, 1.23초가 걸렸음을 한눈에 알 수 있습니다.
+* 에이전트 디버깅: 만약 에이전트가 엉뚱한 답을 했다면 Span 1-1(도구 인자를 잘못 뽑았는지), Span 2-1(DB가 엉뚱한 값을 줬는지), Span 3-1(LLM이 결과를 잘못 요약했는지) 중 어느 단계에서 고장 났는지 즉시 찾을 수 있습니다.
+
