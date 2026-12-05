@@ -4,4 +4,4 @@
 
 ### 전체 구현 아키텍처 (Data Flywheel 흐름) ###
 
-
+![](https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/images/otel-data-flywheel.png)
