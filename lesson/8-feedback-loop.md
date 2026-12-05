@@ -50,3 +50,41 @@ def collect_feedback(req: FeedbackRequest):
     )
     return {"status": "feedback recorded"}
 ```
+
+
+### 2단계: 실패 사례(👎) 자동 추출 및 Golden Dataset 변환 스크립트 ###
+
+주 1회(또는 매일 밤) 배치 작업으로 돌려 사용자가 👎를 누른 트레이스만 뽑아내어 DeepEval용 평가 데이터셋(golden_dataset.json) 초안을 생성합니다.
+
+```
+import json
+from langfuse import Langfuse
+
+langfuse = Langfuse()
+
+def extract_failed_traces_to_dataset():
+    # 1. 관측 서버에서 점수가 0(👎)인 피드백 로그 조회
+    bad_scores = langfuse.fetch_scores(name="user-feedback", value=0).data
+    
+    new_test_cases = []
+    for item in bad_scores:
+        # 해당 피드백이 달린 원본 Trace 상세 내역(질문, 검색된 문서, 오답) 가져오기
+        trace_data = langfuse.fetch_trace(item.trace_id).data
+        
+        new_test_cases.append({
+            "trace_id": item.trace_id,
+            "input": trace_data.input,                  # 사용자 실제 질문
+            "actual_bad_output": trace_data.output,     # 에이전트가 내뱉은 오답 (참고용)
+            "user_complaint": item.comment,             # 사용자 불만 사유
+            "expected_output": "TODO: 담당자가 여기에 모범 답안을 작성하세요" # 사람이 채울 칸
+        })
+
+    # 2. 리뷰 대기용 JSON 파일로 저장
+    with open("review_pending_cases.json", "w", encoding="utf-8") as f:
+        json.dump(new_test_cases, f, ensure_ascii=False, indent=2)
+    
+    print(f"✅ 총 {len(new_test_cases)}건의 실패 사례가 추출되었습니다.")
+
+if __name__ == "__main__":
+    extract_failed_traces_to_dataset()
+```
