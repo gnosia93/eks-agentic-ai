@@ -128,4 +128,5 @@ phoenix serve
 
 웹 화면에서 langgraph-customer-agent 프로젝트를 클릭하고 방금 실행된 Trace 1건을 누르면, 아래와 같이 에이전트의 사고 과정과 도구 호출이 계층 트리(Waterfall)로 펼쳐진다.
 
+![](https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/images/otel-trace-span.png)
 
