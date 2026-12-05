@@ -6,9 +6,6 @@ _This workshop is under construction, Not fully implemented yet_
 ### 워크샵 개요 ###
 본 워크샵은 EKS(Amazon Elastic Kubernetes Service) 환경에서 고성능 GPU 리소스를 효율적으로 관리하며, 단순한 RAG를 넘어 스스로 판단하고 실행하는 Agentic AI를 프로덕션 수준으로 구현하는 것을 목표로 합니다. 오픈 소스 LLM 모델 선정 및 파인튜닝과 더불어, 기업용 서비스의 필수 요건인 보안 가드레일(Guardrails), 정량적 평가(Evaluation), 그리고 지속적 통합/배포(CI/CD) 파이프라인을 포함하고 있으며, 인프라 구축부터 서비스 안정화 및 모니터링까지 LLM 서비스의 전체 생애주기(end-to-end) 에 대해 학습합니다.
 
-
-
-
 ### _Architecture_ ### 
 ![](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/images/worshop-architecture.png)
 _Drawn using Nano Banana 2.0 with a rough prompt, Not perfect but it's amazing !_
@@ -17,7 +14,7 @@ _Drawn using Nano Banana 2.0 with a rough prompt, Not perfect but it's amazing !
 
 * [L1. EKS 설치하기](https://github.com/gnosia93/eks-agentic-ai/tree/main/iac/tf)
 
-* [L2. GPU 할당 및 주피터 설정](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/2-pc-notebook.md)
+* [L2. GPU 할당 및 주피터 노트북 설정](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/2-pc-notebook.md)
      
 * L3. LLM 선택하기
     - [일반 및 언어 모델링 능력 평가 (lm-eval-harness)](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/3-llm-eval-harness.md) →  `이 모델이 기본은 되나?`
