@@ -1,6 +1,6 @@
 
 
-# LangGraph Agentic AI  
+# EKS Agentic AI  
 _This workshop is under construction, Not fully implemented yet_
 
 ### 워크샵 개요 ###
