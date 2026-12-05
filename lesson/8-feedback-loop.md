@@ -88,3 +88,35 @@ def extract_failed_traces_to_dataset():
 if __name__ == "__main__":
     extract_failed_traces_to_dataset()
 ```
+
+
+### 3단계: DeepEval 회귀 테스트에 자동 반영 ###
+
+기획자나 AI 엔지니어가 review_pending_cases.json의 TODO 칸에 모범 답안(expected_output)을 채워 golden_dataset.json에 합치면, PR 시 돌아가는 DeepEval 테스트가 이 파일을 자동으로 읽어 평가합니다.
+
+```
+import json
+import pytest
+from deepeval import assert_test
+from deepeval.test_case import LLMTestCase
+from deepeval.metrics import AnswerRelevancyMetric, FaithfulnessMetric
+
+# 업데이트된 Golden Dataset 로드
+with open("golden_dataset.json", "r", encoding="utf-8") as f:
+    GOLDEN_DATA = json.load(f)
+
+@pytest.mark.parametrize("case", GOLDEN_DATA)
+def test_agent_regression(case):
+    # 현재 수정된 에이전트로 과거 실패했던 질문을 다시 실행
+    new_actual_output, retrieved_docs = run_my_agent(case["input"])
+    
+    test_case = LLMTestCase(
+        input=case["input"],
+        actual_output=new_actual_output,
+        expected_output=case["expected_output"], # 새로 태깅된 모범 답안
+        retrieval_context=retrieved_docs
+    )
+    
+    # 기준 점수(0.8)를 통과해야만 PR 머지 허용
+    assert_test(test_case, [AnswerRelevancyMetric(threshold=0.8), FaithfulnessMetric(threshold=0.8)])
+```
