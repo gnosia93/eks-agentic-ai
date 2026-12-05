@@ -1,6 +1,6 @@
 ![](https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/images/llm-eval-agent-eval.jpg)
 
-## LLM 평가의 중요성 ##
+### LLM / 에이전트 평가의 중요성 ###
 
 "이 에이전트 시스템이 지금 프로덕션 환경에 배포해도 될 만큼 안전하고 정확한가?"를 검증하는 인프라 라인은 결코 AI에게 100% 위임할 수 없다. 골든 데이터셋, 평가 파이프라인, 결정론적 컨트롤를 통해서 에이전트에 대한 통제가 필요하다.
 
