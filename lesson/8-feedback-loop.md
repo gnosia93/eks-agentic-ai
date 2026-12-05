@@ -120,3 +120,10 @@ def test_agent_regression(case):
     # 기준 점수(0.8)를 통과해야만 PR 머지 허용
     assert_test(test_case, [AnswerRelevancyMetric(threshold=0.8), FaithfulnessMetric(threshold=0.8)])
 ```
+
+
+> [!TIP]
+>
+> 사용자가 👎 버튼을 안 누르고 그냥 창을 닫거나 화를 내는 암묵적 피드백(Implicit Feedback)은 별도의 버튼 없이 배치 평가(Online Evaluation)로 잡습니다.
+> 매일 밤 그날 쌓인 전체 트레이스 중 ① 같은 세션(session_id)에서 사용자가 3번 이상 비슷한 질문을 반복한 케이스나 ② gpt-4o-mini 심판관이 백그라운드에서 채점했을 때 환각 점수가 높게 나온 케이스를 자동으로 추출해 review_pending_cases.json에 함께 넣어주면 버튼을 누르지 않은 불만 사례까지 놓치지 않고 데이터셋화할 수 있습니다.
+
