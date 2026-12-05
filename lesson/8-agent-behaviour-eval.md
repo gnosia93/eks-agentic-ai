@@ -1,6 +1,6 @@
 ![](https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/images/agent-execution-trajectory.jpg)
 
-에이전트 행동 평가는 결과물(최종 답변)만 보는 게 아니라 "과정"을 보는 거라 접근이 좀 다릅니다.
+에이전트 행동 평가는 결과물(최종 답변)만 보는 게 아니라 "과정"을 보는 거라 접근이 좀 다르다.
 
 ### 1. 무엇을 평가할지 정의하기 ###
 에이전트의 행동(trajectory)을 평가할 때 보통 이런 축으로 나눕니다.
