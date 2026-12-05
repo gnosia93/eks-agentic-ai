@@ -56,7 +56,6 @@ _Drawn using Nano Banana 2.0 with a rough prompt, Not perfect but it's amazing !
    - [LLM 답변 품질 평가](https://github.com/gnosia93/langgraph-agentic-ai/blob/main/lesson/8-llm-response-eval.md)
    - [에이전트 행동 평가 (tool 선택, 실행 순서)](https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/8-agent-behaviour-eval.md)
    - [골든 데이터셋 구축](https://github.com/gnosia93/langgraph-agentic-ai/blob/main/lesson/8-golden-data.md)
-   - https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/7-llm-eval-hands-on.md  
     
 * [L8. LLMOps](https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/8-llm-ops-guide.md)
    - [LLMOps의 개념 (기존 MLOps와의 차이점 및 전체 라이프사이클)](https://github.com/gnosia93/eks-agentic-ai/blob/main/lesson/8-llmops.md)
@@ -86,6 +85,12 @@ _Drawn using Nano Banana 2.0 with a rough prompt, Not perfect but it's amazing !
 
 * L12. Observability
    - [LangFuse 사용하기](https://github.com/gnosia93/langgraph-agentic-ai/blob/main/lesson/13-langfuse.md)
+
+### 워크샵 주제 ###
+
+   - https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/7-llm-eval-hands-on.md  
+
+
      
 ### _Appendix_ ###
 
