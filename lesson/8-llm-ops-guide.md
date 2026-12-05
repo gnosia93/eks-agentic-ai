@@ -5,12 +5,7 @@
 
 ### 전체 LLMOps 라이프사이클 ###
 
-```text
-[1. 프롬프트 버전 관리] ➔ [2. LLM 애플리케이션(또는 RAG/에이전트) 로직 테스트 자동화 (CI/CD)] ➔ [3. 배포 및 서빙 (Gateway & Cache)]
-         ▲                                                                         │
-         │                                                                         ▼
-[6. 피드백 루프 & 데이터셋] ◄─── [5. 관찰 가능성 (Observability)] ◄─── [4. 실시간 보안 & 가드레일]
-```
+![](https://github.com/gnosia93/lgraph-agentic-ai/blob/main/lesson/images/llmops-lifecycle.jpg)
 
 
 ### 1. LLMOps의 개념 (기존 MLOps와의 차이점 및 전체 라이프사이클) ###
